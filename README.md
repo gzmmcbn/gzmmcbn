@@ -8,15 +8,19 @@ Veriden **iş dünyasında aksiyon alınabilir içgörüler** üreten bir **Data
 ---
 
 ### Yetkinlikler ve Araçlar
-
-| Alan | Teknolojiler & Yöntemler |
+| Alan | Temel & İleri Kütüphaneler / Teknolojiler |
 |---|---|
-| **Programlama & Veri Analizi** | Python · Pandas · NumPy · SQL |
+| **Programlama & Veri Analizi** | Python · Pandas · NumPy · SciPy · SQL |
 | **Veritabanı & SQL** | PostgreSQL · PL/SQL · T-SQL · SQLite |
-| **Makine Öğrenmesi & İstatistik** | Scikit-learn · Statsmodels (OLS) · KMeans · RFM · Regresyon · Cross-Validation |
-| **Görselleştirme & BI** | Matplotlib · Seaborn · Yellowbrick · Power BI |
+| **Makine Öğrenmesi & İstatistik** | Scikit-learn · Statsmodels (OLS) · XGBoost · LightGBM · CatBoost · Optuna · SHAP · KMeans · RFM |
+| **Derin Öğrenme (Deep Learning)** | PyTorch · TensorFlow · Keras |
+| **Computer Vision** | OpenCV · Ultralytics (YOLO) · Pillow · Albumentations |
+| **NLP & LLM / RAG Mimarisi** | NLTK · spaCy · Hugging Face Transformers · Sentence-Transformers · LangChain · LlamaIndex · **Ollama** · FAISS · ChromaDB |
+| **Zaman Serisi (Time Series)** | Statsmodels (ARIMA / SARIMA) · Prophet · sktime |
+| **Tavsiye Sistemleri** | Surprise · LightFM · Implicit · Scikit-learn (Cosine Similarity) |
+| **MLOps & Dağıtım** | MLflow · DVC · FastAPI · Streamlit · Docker · GitHub Actions · Evidently |
+| **Görselleştirme & BI** | Matplotlib · Seaborn · Plotly · Yellowbrick · Power BI |
 | **Geliştirme Ortamı** | Visual Studio Code · PyCharm · Jupyter Notebook · Google Colab · Git & GitHub |
-
 ---
 
 ### Öne Çıkan Projeler
