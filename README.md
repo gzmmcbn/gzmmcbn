@@ -11,10 +11,11 @@ Veriden **iş dünyasında aksiyon alınabilir içgörüler** üreten bir **Data
 
 | Alan | Teknolojiler & Yöntemler |
 |---|---|
-| **Programlama & Veri Analizi** | Python · Pandas · NumPy · SQL · SQLite |
+| **Programlama & Veri Analizi** | Python · Pandas · NumPy · SQL |
+| **Veritabanı & SQL** | PostgreSQL · PL/SQL · T-SQL · SQLite |
 | **Makine Öğrenmesi & İstatistik** | Scikit-learn · Statsmodels (OLS) · KMeans · RFM · Regresyon · Cross-Validation |
 | **Görselleştirme & BI** | Matplotlib · Seaborn · Yellowbrick · Power BI |
-| **Geliştirme Ortamı** | Jupyter Notebook · Google Colab · Git & GitHub |
+| **Geliştirme Ortamı** | Visual Studio Code · PyCharm · Jupyter Notebook · Google Colab · Git & GitHub |
 
 ---
 
@@ -36,4 +37,4 @@ Veriden **iş dünyasında aksiyon alınabilir içgörüler** üreten bir **Data
 
 ### İletişim ve İş Birliği
 
-Yeni veri analitiği / veri bilimi projeleri, portföy paylaşımları ve iş fırsatları için bana [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fgizem-coban-analytics) üzerinden ulaşabilirsiniz.
+Yeni veri analitiği / veri bilimi projeleri, portföy paylaşımları ve iş fırsatları için bana [LinkedIn](https://www.linkedin.com/in/gizem-coban-analytics) üzerinden ulaşabilirsiniz.
